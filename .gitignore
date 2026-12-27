@@ -17,3 +17,6 @@ __pycache__/
 # Ethics documents containing personal information
 *ethics*
 *Ethics*
+
+# Confidential AtoZ Fulfilment dataset
+*.csv
